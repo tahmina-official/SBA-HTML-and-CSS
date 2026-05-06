@@ -1,0 +1,85 @@
+/* BACKGROUND */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAVBAR */
+.header {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(12px);
+  background: rgba(20, 20, 40, 0.6);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+}
+
+.logo span {
+  color: #00d4ff;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-menu a:hover {
+  color: #00d4ff;
+}
+
+.profile-img {
+width: 80px;
+border-radius: 50%;
+}
+
+/* CARDS */
+.card-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  text-align: center;
+  transition: 0.3s;
+  animation: slideUp 1s ease-in; /* Animation 1 */
+}
+
+/* Defines animation */
+@keyframes slideUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Animation 2 */
+.card-box:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+  margin-top: 40px;
+}
+
