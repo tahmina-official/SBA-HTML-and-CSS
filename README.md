@@ -5,21 +5,7 @@ It demonstrates proper web structure, responsive layout, and modern front-end de
 
 ---
 
-## 🚀 Live Preview : https://github.com/tahmina-official/SBA-HTML-and-CSS.git
-
----
-
-## 📁 Project Structure
-/project-folder
-│── index.html
-│── gallery.html
-│── contact.html
-│── styles.css
-│── /media
-│ ├── images
-│ └── video
-│── README.md
-
+## 🚀 Live Preview : https://tahmina-official.github.io/SBA-HTML-and-CSS/
 
 ---
 
