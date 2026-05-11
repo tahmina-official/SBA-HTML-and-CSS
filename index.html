@@ -1,51 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html> <!-- This document uses modern HTML5.        -->
+<html lang="en"> <!-- Root element of the page and language is English -->
 
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"> <!-- Supports almost all characters and symbols worldwide. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Makes the website responsive on mobile devices. -->
   <title>Home</title>
+  <link rel="icon" href="./media/images/favicon.ico" type="image/x-icon">
 
-  <!-- Bootstrap -->
+  <!-- Bootstrap CSS Link -->
+  <!-- Imports Bootstrap 5 CSS framework. -->
+  <!-- Benefits: Responsive grid system, Ready-made classes, Faster UI design -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Link External CSS -->
   <link rel="stylesheet" href="./styles.css">
 
+  <!-- Internal CSS -->
   <style>
-    .hero {
-      text-shadow: 2px 2px 5px black;
-      animation: fadeZoomIn 1.5s ease-in-out;
+    table {
+      margin-top: 15px;
     }
-
-    @keyframes fadeZoomIn {
-      0% {
-        opacity: 0;
-        transform: scale(0.8);
-      }
-
-      100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-    }
-    
   </style>
 </head>
 
-<body>
+<body> <!-- Visible content of the webpage begins here. -->
+  <header class="header"> <!-- Semantic HTML for top section. -->
+    <!-- Bootstrap navbar internally uses Flexbox. display: flex; flex-direction: row; So navbar items naturally align horizontally.-->
+    <!-- Navbar expands horizontally on large screens & collapses vertically on small screens-->
+    <nav class="navbar navbar-expand-lg"> 
 
-  <header class="header">
-    <nav class="navbar">
+      <div class="logo">tech<span>tahus</span></div> <!-- <span> lets you style part of text differently. -->
 
-      <div class="logo">tech<span>tahus</span></div>
-
-      <ul class="nav-menu">
+      <ul class="nav-menu"> <!-- Unordered list for navigation items. -->
         <li><a href="./index.html">Home</a></li>
         <li><a href="./gallery.html">Gallery</a></li>
         <li><a href="./contact.html">Contact</a></li>
 
         <li>
-          <select class="nav-select">
+          <select class="nav-select"> <!-- Creates a dropdown menu. -->
             <option>More</option>
             <option>About</option>
             <option>Services</option>
@@ -56,28 +49,30 @@
     </nav>
   </header>
 
-  <main>
+  <main> <!-- Semantic container for primary page content. -->
 
     <section class="hero text-center text-white">
+      <!-- hero → custom CSS | text-center → Bootstrap center alignment | text-white → white text -->
       <h1 style="color: orange;" class="hero">Welcome to My Website</h1>
-      <p>Modern Semantic HTML + Bootstrap + Flexbox</p>
+      <!-- Inline style sets text orange | Hero animation applied -->
+      <p>Modern Semantic HTML + Bootstrap + Flexbox</p> <!-- Subtitle text. -->
       <img src="./media/images/profilepic.png" alt="image" class="profile-img">
     </section>
 
-    <section class="container mt-4">
-      <div class="row">
-
-        <article class="col-md-4 card-box">
+    <section class="container mt-4"> <!-- container → responsive layout | mt-4 → margin-top spacing -->
+      <div class="row"> <!-- Creates a row layout. -->
+        <!-- article → semantic content block | col-md-4 → 3 equal columns on medium+ screens | Bootstrap grid has 12 columns: 4 + 4 + 4 = 12 -->
+        <article class="col-md-4 card-box"> <!-- Card 1 -->
           <h3>HTML</h3>
           <p>Structure of the web</p>
         </article>
 
-        <article class="col-md-4 card-box">
+        <article class="col-md-4 card-box"> <!-- Card 2 -->
           <h3>CSS</h3>
           <p>Design and styling</p>
         </article>
 
-        <article class="col-md-4 card-box">
+        <article class="col-md-4 card-box"> <!-- Card 3 -->
           <h3>Bootstrap</h3>
           <p>Responsive grid system</p>
         </article>
@@ -85,10 +80,10 @@
       </div>
     </section>
 
-    <section class="container mt-4">
+    <section class="container mt-4"> <!-- Another Bootstrap container. -->
       <h2 class="text-white">Skills Table</h2>
 
-      <table class="table table-dark table-bordered">
+      <table class="table table-dark table-bordered"> <!-- table → Base Bootstrap table | Dark theme | Adds borders -->
         <tr>
           <th>Skill</th>
           <th>Level</th>
@@ -110,7 +105,7 @@
 
   </main>
 
-  <footer class="footer">
+  <footer class="footer">    <!-- Semantic footer section. -->
     <p>© 2026 Tahmina Akter</p>
   </footer>
 
